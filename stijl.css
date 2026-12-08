@@ -1,0 +1,80 @@
+/* Bootcomputer-site. Kleuren uit het logo: groen #1c4030, goud #d8c48e. */
+:root {
+  color-scheme: dark;
+  --bg: #0b1a14;
+  --vlak: #12261d;
+  --rand: #24443a;
+  --tekst: #eef2ee;
+  --meta: #a9bcb2;
+  --goud: #d8c48e;
+  --groen: #1c4030;
+  --let: #f2b84b;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--tekst); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--goud); }
+.breed { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+.kop { position: sticky; top: 0; z-index: 5; background: rgba(11, 26, 20, .92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--rand); }
+.kop-rij { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 56px; }
+.merk { display: flex; align-items: center; gap: 10px; color: var(--tekst); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+.kop nav { display: flex; gap: 18px; }
+.kop nav a { color: var(--meta); text-decoration: none; font-size: .95rem; }
+.kop nav a:hover { color: var(--tekst); }
+
+.banner { background: #3a2c0c; border-bottom: 1px solid #6b5418; color: #ffe2a3; font-size: .95rem; }
+.banner .breed { padding-top: 10px; padding-bottom: 10px; }
+.banner .breed::before { content: "Let op: "; font-weight: 700; color: var(--let); }
+
+.hero { padding: 56px 0 40px; background: radial-gradient(ellipse at 70% 30%, #1c4030 0%, transparent 60%); }
+.hero-rij { display: grid; grid-template-columns: 1fr 1.15fr; gap: 40px; align-items: center; }
+.hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin: 0 0 14px; }
+.hero h1 small { display: block; font-size: .95rem; font-weight: 400; color: var(--meta); margin-top: 6px; }
+.pitch { font-size: 1.15rem; color: #d6e1da; margin: 0 0 22px; }
+.scherm { border-radius: 14px; padding: 10px; background: #050a08; border: 1px solid var(--rand); box-shadow: 0 20px 50px rgba(0, 0, 0, .5); }
+.scherm img { border-radius: 6px; }
+
+.knoppen { display: flex; flex-wrap: wrap; gap: 12px; }
+.knop { display: inline-block; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--goud); color: var(--goud); text-decoration: none; font-weight: 600; }
+.knop:hover { background: rgba(216, 196, 142, .12); }
+.knop-hoofd { background: var(--goud); color: #13241c; }
+.knop-hoofd:hover { background: #e6d6a8; }
+.knop-uit { border-color: var(--rand); color: var(--meta); cursor: default; }
+
+.blok { padding: 44px 20px 8px; }
+h2 { font-size: 1.7rem; margin: 0 0 18px; }
+h3 { font-size: 1.08rem; margin: 0 0 6px; color: var(--goud); }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.kaart { background: var(--vlak); border: 1px solid var(--rand); border-radius: 12px; padding: 18px; }
+.kaart p { margin: 0; color: #d3ddd7; font-size: .97rem; }
+.download { display: flex; flex-direction: column; gap: 12px; }
+.download p { flex: 1; }
+.download .knop { align-self: flex-start; }
+.meta { color: var(--meta); }
+
+.schermen { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.scherm-fig { margin: 0; }
+.scherm-fig img, .plek { border-radius: 10px; border: 1px solid var(--rand); aspect-ratio: 5 / 3; width: 100%; object-fit: cover; }
+.plek { display: flex; align-items: center; justify-content: center; color: var(--meta); background: repeating-linear-gradient(45deg, #10221a, #10221a 12px, #0d1d16 12px, #0d1d16 24px); }
+figcaption { color: var(--meta); font-size: .92rem; margin-top: 8px; }
+
+.lijst { padding-left: 20px; margin: 0; }
+.lijst li { margin: 6px 0; }
+.links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 22px; }
+
+#disclaimer p { color: var(--meta); font-size: .95rem; }
+.voet { margin-top: 48px; border-top: 1px solid var(--rand); color: var(--meta); font-size: .9rem; padding: 18px 0 28px; }
+.fout { background: #4a1616; padding: 12px 20px; border-radius: 8px; }
+
+@media (max-width: 800px) {
+  .hero { padding-top: 32px; }
+  .hero-rij { grid-template-columns: 1fr; gap: 28px; }
+  .kop nav { gap: 12px; }
+  .kop nav a { font-size: .88rem; }
+}
+@media (max-width: 480px) {
+  .kop nav a:not([href="#downloads"]) { display: none; }
+  body { font-size: 16px; }
+}

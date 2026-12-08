@@ -1,0 +1,33 @@
+# AGENTS.md: de Bootcomputer-website aanpassen (voor elke AI)
+
+Dit is de productsite van **Bootcomputer** (voorheen BKOS), een open, niet-commercieel boordcomputerproject.
+De site draait op GitHub Pages (`https://brennyc86.github.io/bootcomputer-site/`, later `https://bootcomputer.nl`).
+Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
+
+## Waar staat wat
+- `inhoud.json`: **alle teksten**, functies, downloads en links. Bijna elke wijziging hoort alleen hier.
+- `index.html`: de opbouw van de pagina (secties met `data-veld="..."` en lege lijsten die `site.js` vult).
+- `site.js`: zet de inhoud uit `inhoud.json` op de pagina. Haalt de nieuwste stabiele firmware op uit
+  `https://raw.githubusercontent.com/brennyc86/BKOS-NUI/main/firmware/releases.json` (veld `url_s3`).
+- `stijl.css`: opmaak (kleuren uit het logo: groen `#1c4030`, goud `#d8c48e`).
+- `afbeeldingen/`: logo, schermafbeeldingen, foto's. Schermafbeeldingen bij voorkeur 800×480 (JPEG, ~80% kwaliteit).
+- `.pages.yml`: formulierdefinitie voor Pages CMS. **Voeg je een veld toe aan `inhoud.json`, zet het er dan ook
+  in.** Anders laat Pages CMS het veld bij de volgende bewerking weg.
+- `docs/ADVIES.md`: het oorspronkelijke advies (hosting, DNS, licentie, naamswijziging).
+
+## Regels
+- Taal: Nederlands, kort en helder, zonder marketingoverdrijving. Engels komt later als `inhoud.en.json`.
+- Houd de **testfase-banner** en de **disclaimer** altijd op de site (testfase, eigen risico, geen vervanging van
+  navigatie- of veiligheidsapparatuur).
+- **Geen privé-gegevens**: geen e-mailadres, telefoonnummer of adres van de eigenaar. Contact loopt via GitHub-issues.
+- **Geen tracking, geen cookies en geen externe lettertypes of scripts** (anders is een cookiebanner nodig).
+- Noem het project geen "open source" als de eigenaar voor een niet-commerciële licentie kiest; zie `docs/ADVIES.md`.
+- Beweer niets over functies wat de firmware niet doet. Bron: `CLAUDE.md` en `docs/` in `brennyc86/BKOS-NUI`.
+- Pas het `CNAME`-bestand alleen aan op verzoek van de eigenaar (dit bepaalt het domein).
+- Geen build-stap, frameworks of npm toevoegen; de site moet met gewone bestanden blijven werken.
+
+## Controleren voor je pusht
+1. `python3 -m json.tool inhoud.json > /dev/null` (geldige JSON? Een fout maakt de hele pagina leeg.)
+2. Lokaal bekijken: `python3 -m http.server` in deze map en open `http://localhost:8000/`. Controleer de breedte
+   van een telefoon (390 px) en van een computer (1280 px).
+3. Commit met een duidelijke Nederlandse omschrijving en push naar `main`.

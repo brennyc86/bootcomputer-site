@@ -1,0 +1,74 @@
+# Pages CMS (https://pagescms.org): bewerk inhoud.json via een formulier.
+# Elk veld in inhoud.json moet hier ook staan, anders verdwijnt het bij opslaan.
+media:
+  input: afbeeldingen
+  output: afbeeldingen
+
+content:
+  - name: inhoud
+    label: Inhoud website
+    type: file
+    path: inhoud.json
+    format: json
+    fields:
+      - { name: naam, label: Naam, type: string }
+      - { name: ondertitel, label: Ondertitel, type: string }
+      - { name: pitch, label: Korte omschrijving, type: text }
+      - { name: banner, label: Testfase-banner, type: text }
+      - name: hero_knoppen
+        label: Knoppen bovenaan
+        type: object
+        list: true
+        fields:
+          - { name: tekst, label: Tekst, type: string }
+          - { name: link, label: Link, type: string }
+          - { name: soort, label: "Soort (hoofd of neutraal)", type: string }
+      - name: hero_afbeelding
+        label: Afbeelding bovenaan
+        type: object
+        fields:
+          - { name: bestand, label: Afbeelding, type: image }
+          - { name: alt, label: Omschrijving voor schermlezers, type: string }
+      - { name: functies_titel, label: Titel functies, type: string }
+      - name: functies
+        label: Functies
+        type: object
+        list: true
+        fields:
+          - { name: titel, label: Titel, type: string }
+          - { name: tekst, label: Tekst, type: text }
+      - { name: schermen_titel, label: Titel schermafbeeldingen, type: string }
+      - name: schermen
+        label: Schermafbeeldingen
+        type: object
+        list: true
+        fields:
+          - { name: bestand, label: Afbeelding (leeg = plek), type: image }
+          - { name: onderschrift, label: Onderschrift, type: string }
+      - { name: hardware_titel, label: Titel hardware, type: string }
+      - { name: hardware, label: Hardware (regels), type: string, list: true }
+      - { name: downloads_titel, label: Titel downloads, type: string }
+      - { name: downloads_intro, label: Inleiding downloads, type: text }
+      - name: downloads
+        label: Downloads
+        type: object
+        list: true
+        fields:
+          - { name: titel, label: Titel, type: string }
+          - { name: tekst, label: Tekst, type: text }
+          - { name: link, label: "Link (leeg = nog niet beschikbaar)", type: string }
+          - { name: knop, label: Tekst op de knop, type: string }
+          - { name: automatisch, label: "Automatisch (firmware_s3 = nieuwste stabiele firmware; anders leeg)", type: string }
+      - { name: meedoen_titel, label: Titel meedoen, type: string }
+      - { name: meedoen, label: Tekst meedoen, type: text }
+      - name: meedoen_links
+        label: Links meedoen
+        type: object
+        list: true
+        fields:
+          - { name: tekst, label: Tekst, type: string }
+          - { name: link, label: Link, type: string }
+      - { name: disclaimer_titel, label: Titel disclaimer, type: string }
+      - { name: disclaimer, label: Disclaimer, type: text }
+      - { name: privacy, label: Privacyzin, type: text }
+      - { name: voettekst, label: Voettekst, type: string }

@@ -1,0 +1,63 @@
+{
+  "naam": "Bootcomputer",
+  "ondertitel": "voorheen BKOS",
+  "pitch": "Een open-source boordcomputer voor je boot. Verlichting, schakelpaneel, weer, getij en stroming op één 7-inch aanraakscherm, en vanaf je telefoon te bedienen.",
+  "banner": "In testfase. Bootcomputer is een open-source, niet-commercieel hobbyproject. Er is nog geen kant-en-klaar product te koop; gebruik is op eigen risico.",
+  "hero_knoppen": [
+    { "tekst": "Probeer de demo", "link": "https://brennyc86.github.io/bkos/demo/", "soort": "hoofd" },
+    { "tekst": "Naar de downloads", "link": "#downloads", "soort": "neutraal" }
+  ],
+  "hero_afbeelding": { "bestand": "afbeeldingen/scherm-huispaneel.jpg", "alt": "Het huispaneel van de boordcomputer: verlichting en apparaten als tegels op het aanraakscherm" },
+
+  "functies_titel": "Wat het doet",
+  "functies": [
+    { "titel": "Schakelpaneel en verlichting", "tekst": "Binnen- en buitenverlichting, wit of rood nachtlicht, apparaten zoals 230V, water en USB. Met ALLES AAN/UIT voor de kajuit." },
+    { "titel": "Vaarmodus en lantaarns", "tekst": "Kies haven, zeilen, motor of anker; de navigatieverlichting volgt de vaarmodus en kan automatisch aan als het donker wordt." },
+    { "titel": "Weer, getij en stroming", "tekst": "Weersverwachting, getijden en een vaartijdplanner die rekening houdt met de stroming tussen havens in Nederland en België." },
+    { "titel": "Telefoon als afstandsbediening", "tekst": "Het scherm maakt zijn eigen wifi-hotspot. Je telefoon toont dezelfde schermen, beveiligd met een pincode. Op afstand kan het ook via internet." },
+    { "titel": "Uitbreidbare in- en uitgangen", "tekst": "IO-modules met een eigen microcontroller schakelen lampen en lezen schakelaars. Ingangen worden nooit als uitgang aangestuurd." },
+    { "titel": "Victron uitlezen", "tekst": "Accu, zonnelader en omvormer van Victron worden via Bluetooth meegelezen, zonder extra kabels." },
+    { "titel": "Apps", "tekst": "Een kleine appwinkel met Lua-apps, zoals een fotolijst, schaak, dam en zeeslag. Iedereen kan een app maken en aanbieden." },
+    { "titel": "Draadloze updates", "tekst": "Nieuwe versies komen draadloos binnen, met een stabiel en een testkanaal. Een herstelmenu bij het opstarten helpt als iets misgaat." }
+  ],
+
+  "schermen_titel": "Zo ziet het eruit",
+  "schermen": [
+    { "bestand": "afbeeldingen/scherm-huispaneel.jpg", "onderschrift": "Huispaneel: verlichting en apparaten" },
+    { "bestand": "", "onderschrift": "Hoofdscherm met vaarmodus (afbeelding volgt)" },
+    { "bestand": "", "onderschrift": "Weer, getij en stroming (afbeelding volgt)" }
+  ],
+
+  "hardware_titel": "Hardware",
+  "hardware": [
+    "7-inch ESP32-S3-aanraakscherm (800 × 480). Dit is het platform dat nu getest wordt.",
+    "IO-modules met een ATtiny3217 voor het schakelen van lampen en het lezen van schakelaars.",
+    "Kleinere schermen (2,8 en 4 inch) en de Raspberry Pi Pico draaien experimenteel mee, maar worden nu niet getest.",
+    "Printplaten (gerberbestanden) en een 3D-printbare behuizing volgen."
+  ],
+
+  "downloads_titel": "Downloads",
+  "downloads_intro": "Alles is gratis te downloaden. De firmware zet je het makkelijkst op het scherm met de web-installer in Chrome of Edge, via een USB-kabel.",
+  "downloads": [
+    { "titel": "Web-installer", "tekst": "Installeer of herstel de firmware vanuit je browser (Chrome of Edge, via USB).", "link": "https://brennyc86.github.io/BKOS-NUI/installer/", "knop": "Open de installer" },
+    { "titel": "Firmware 7-inch scherm", "tekst": "Laatste stabiele versie als .bin-bestand voor de ESP32-S3.", "link": "https://github.com/brennyc86/BKOS-NUI/tree/main/firmware", "knop": "Download", "automatisch": "firmware_s3" },
+    { "titel": "Installer voor Windows", "tekst": "Losse installer als je liever geen browser gebruikt.", "link": "https://github.com/brennyc86/BKOS-installer/releases/latest", "knop": "Naar de download" },
+    { "titel": "Telefoon-app", "tekst": "De webapp om je boordcomputer vanaf je telefoon te bedienen.", "link": "https://brennyc86.github.io/bkos/", "knop": "Open de app" },
+    { "titel": "Printplaten (gerbers)", "tekst": "De gerberbestanden voor de printplaten worden hier gedeeld zodra ze klaar zijn.", "link": "", "knop": "Binnenkort" },
+    { "titel": "3D-printbare onderdelen", "tekst": "Modellen voor onder meer een afdekplaat, als STL-bestand.", "link": "https://github.com/brennyc86/bkos-afdekplaat", "knop": "Bekijk de bestanden" }
+  ],
+
+  "meedoen_titel": "Meedoen en broncode",
+  "meedoen": "Alle broncode staat openbaar op GitHub. Fout gevonden of een idee? Maak een issue aan. Wil je een app maken, lees dan de app-handleiding.",
+  "meedoen_links": [
+    { "tekst": "Broncode van de firmware", "link": "https://github.com/brennyc86/BKOS-NUI" },
+    { "tekst": "Fout of idee melden", "link": "https://github.com/brennyc86/BKOS-NUI/issues" },
+    { "tekst": "Handleiding voor apps", "link": "https://github.com/brennyc86/BKOS-NUI/blob/main/docs/BKOS_APP_HANDLEIDING.md" },
+    { "tekst": "Broncode van deze website", "link": "https://github.com/brennyc86/bootcomputer-site" }
+  ],
+
+  "disclaimer_titel": "Disclaimer",
+  "disclaimer": "Bootcomputer is in ontwikkeling en wordt nog getest. Gebruik is op eigen risico. Het is geen vervanging van goedgekeurde navigatie- of veiligheidsapparatuur, en werk aan de elektrische installatie van je boot laat je bij twijfel over aan een vakman. De software en bestanden worden geleverd zonder enige garantie.",
+  "privacy": "Deze website gebruikt geen cookies en geen tracking. Hij wordt gehost door GitHub, dat zoals elke host de IP-adressen van bezoekers verwerkt.",
+  "voettekst": "Bootcomputer is een open-source, niet-commercieel project."
+}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bootcomputer: open-source boordcomputer voor je boot</title>
+<meta name="description" content="Bootcomputer is een open-source, niet-commercieel boordcomputerproject: verlichting, schakelpaneel, weer, getij en stroming op één aanraakscherm. Nu in testfase.">
+<meta property="og:title" content="Bootcomputer">
+<meta property="og:description" content="Open-source boordcomputer voor je boot. In testfase.">
+<meta property="og:image" content="afbeeldingen/scherm-huispaneel.jpg">
+<meta name="theme-color" content="#0b1a14">
+<link rel="icon" href="afbeeldingen/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<!-- Alle teksten staan in inhoud.json. Pas daar de tekst aan, niet hier. Zie AGENTS.md. -->
+<header class="kop">
+  <div class="breed kop-rij">
+    <a class="merk" href="#top"><img src="afbeeldingen/logo.svg" alt="" width="54" height="18"><span data-veld="naam">Bootcomputer</span></a>
+    <nav>
+      <a href="#functies">Functies</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#meedoen">Meedoen</a>
+    </nav>
+  </div>
+</header>
+
+<div class="banner" role="note"><div class="breed" data-veld="banner"></div></div>
+
+<main id="top">
+  <section class="hero">
+    <div class="breed hero-rij">
+      <div class="hero-tekst">
+        <h1><span data-veld="naam">Bootcomputer</span> <small data-veld="ondertitel"></small></h1>
+        <p class="pitch" data-veld="pitch"></p>
+        <div class="knoppen" id="hero-knoppen"></div>
+      </div>
+      <div class="hero-beeld"><div class="scherm"><img id="hero-img" src="afbeeldingen/scherm-huispaneel.jpg" alt="" width="800" height="480"></div></div>
+    </div>
+  </section>
+
+  <section id="functies" class="breed blok">
+    <h2 data-veld="functies_titel"></h2>
+    <div class="raster" id="functies-lijst"></div>
+  </section>
+
+  <section class="breed blok">
+    <h2 data-veld="schermen_titel"></h2>
+    <div class="raster schermen" id="schermen-lijst"></div>
+  </section>
+
+  <section class="breed blok">
+    <h2 data-veld="hardware_titel"></h2>
+    <ul class="lijst" id="hardware-lijst"></ul>
+  </section>
+
+  <section id="downloads" class="breed blok">
+    <h2 data-veld="downloads_titel"></h2>
+    <p data-veld="downloads_intro"></p>
+    <div class="raster" id="downloads-lijst"></div>
+  </section>
+
+  <section id="meedoen" class="breed blok">
+    <h2 data-veld="meedoen_titel"></h2>
+    <p data-veld="meedoen"></p>
+    <ul class="links" id="meedoen-links"></ul>
+  </section>
+
+  <section id="disclaimer" class="breed blok">
+    <h2 data-veld="disclaimer_titel"></h2>
+    <p data-veld="disclaimer"></p>
+  </section>
+</main>
+
+<footer class="voet">
+  <div class="breed">
+    <p><span data-veld="voettekst"></span> <span data-veld="privacy"></span></p>
+  </div>
+</footer>
+
+<noscript><p class="breed">Deze pagina heeft JavaScript nodig om de teksten te tonen. De broncode staat op <a href="https://github.com/brennyc86/BKOS-NUI">GitHub</a>.</p></noscript>
+<script src="site.js"></script>
+</body>
+</html>
