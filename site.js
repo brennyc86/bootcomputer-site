@@ -44,6 +44,14 @@
       fl.appendChild(k);
     });
 
+    var cl = document.getElementById("connect-lijst");
+    (d.connect || []).forEach(function (c) {
+      var k = el("article", "kaart connect");
+      k.appendChild(el("h3", "", c.titel));
+      k.appendChild(el("p", "", c.tekst));
+      cl.appendChild(k);
+    });
+
     var sl = document.getElementById("schermen-lijst");
     (d.schermen || []).forEach(function (s) {
       var fig = el("figure", "scherm-fig");
@@ -76,11 +84,13 @@
       dl.appendChild(k);
     });
 
-    var ml = document.getElementById("meedoen-links");
-    (d.meedoen_links || []).forEach(function (m) {
-      var li = el("li");
-      li.appendChild(link(m.tekst, m.link));
-      ml.appendChild(li);
+    [["meedoen-links", d.meedoen_links], ["licentie-links", d.licentie_links]].forEach(function (paar) {
+      var ul = document.getElementById(paar[0]);
+      (paar[1] || []).forEach(function (m) {
+        var li = el("li");
+        li.appendChild(link(m.tekst, m.link));
+        ul.appendChild(li);
+      });
     });
   }
 

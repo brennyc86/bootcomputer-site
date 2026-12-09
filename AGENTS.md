@@ -21,7 +21,12 @@ Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
   navigatie- of veiligheidsapparatuur).
 - **Geen privé-gegevens**: geen e-mailadres, telefoonnummer of adres van de eigenaar. Contact loopt via GitHub-issues.
 - **Geen tracking, geen cookies en geen externe lettertypes of scripts** (anders is een cookiebanner nodig).
-- Noem het project geen "open source" als de eigenaar voor een niet-commerciële licentie kiest; zie `docs/ADVIES.md`.
+- Noem het project **niet "open source"** (de licentie is niet-commercieel). Zeg "open, vrij te gebruiken voor hobby".
+  Licentie: software PolyForm Noncommercial 1.0.0, hardware en documentatie CC BY-NC-SA 4.0, commercieel alleen in
+  overleg. Zie `LICENTIE.md`.
+- Namen van de telefoonkoppeling: **BKOS Offline connect** (via het netwerk van de boot, zonder internet) en
+  **BKOS Online connect** (via internet; heette eerder BKOS Brug). Kort: BKOS Offline / BKOS Online. Benadruk dat de
+  bootfuncties zonder internet blijven werken.
 - Beweer niets over functies wat de firmware niet doet. Bron: `CLAUDE.md` en `docs/` in `brennyc86/BKOS-NUI`.
 - Pas het `CNAME`-bestand alleen aan op verzoek van de eigenaar (dit bepaalt het domein).
 - Geen build-stap, frameworks of npm toevoegen; de site moet met gewone bestanden blijven werken.

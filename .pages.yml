@@ -37,6 +37,15 @@ content:
         fields:
           - { name: titel, label: Titel, type: string }
           - { name: tekst, label: Tekst, type: text }
+      - { name: connect_titel, label: Titel online/offline, type: string }
+      - { name: connect_intro, label: Uitleg online/offline, type: text }
+      - name: connect
+        label: Offline en Online connect
+        type: object
+        list: true
+        fields:
+          - { name: titel, label: Titel, type: string }
+          - { name: tekst, label: Tekst, type: text }
       - { name: schermen_titel, label: Titel schermafbeeldingen, type: string }
       - name: schermen
         label: Schermafbeeldingen
@@ -63,6 +72,15 @@ content:
       - { name: meedoen, label: Tekst meedoen, type: text }
       - name: meedoen_links
         label: Links meedoen
+        type: object
+        list: true
+        fields:
+          - { name: tekst, label: Tekst, type: string }
+          - { name: link, label: Link, type: string }
+      - { name: licentie_titel, label: Titel licentie, type: string }
+      - { name: licentie, label: Tekst licentie, type: text }
+      - name: licentie_links
+        label: Links licentie
         type: object
         list: true
         fields:

@@ -1,6 +1,7 @@
 # bootcomputer-site
 
-Productwebsite van **Bootcomputer** (voorheen BKOS): een open, niet-commercieel boordcomputerproject.
+Productwebsite van **Bootcomputer** (voorheen BKOS): een open, niet-commercieel boordcomputerproject,
+vrij te gebruiken voor hobby.
 Het project zit nog in de testfase.
 
 - Live (test): https://brennyc86.github.io/bootcomputer-site/
@@ -14,3 +15,7 @@ Alle teksten staan in [`inhoud.json`](inhoud.json). Je kunt ze op drie manieren 
 - **met een AI**: laat die eerst [`AGENTS.md`](AGENTS.md) lezen.
 
 Achtergrond (hosting, DNS, licentie, naamswijziging): [`docs/ADVIES.md`](docs/ADVIES.md).
+
+## Licentie
+De code van de site valt onder PolyForm Noncommercial 1.0.0 ([`LICENSE`](LICENSE)). Teksten en afbeeldingen vallen onder
+CC BY-NC-SA 4.0, behalve de Unsplash-foto's. Uitleg staat in [`LICENTIE.md`](LICENTIE.md) en de afspraken voor bijdragen in [`CONTRIBUTING.md`](CONTRIBUTING.md).

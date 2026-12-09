@@ -77,7 +77,11 @@ Eén GitHub-repo kan maar één eigen domein hebben. Er zijn drie opties:
 2. **Een mini-repo op GitHub Pages** (`boordcomputer-eu-doorsturen`) met alleen een `index.html` die doorverwijst, en daarop het domein boordcomputer.eu. Hetzelfde DNS-recept als hierboven, en wel HTTPS. Dit kan ik maken.
 3. **Cloudflare** (als je de nameservers daarheen verhuist): een gratis "Redirect Rule" met HTTPS.
 
-## 6. Licentie: maak een keuze
+## 6. Licentie
+
+> **Besluit (9 december 2026):** route B. Software valt onder PolyForm Noncommercial 1.0.0, hardware en documentatie onder CC BY-NC-SA 4.0, en commercieel gebruik kan alleen in overleg met een aparte licentie. Daarbij hoort een bijdrage-afspraak in `CONTRIBUTING.md`. Copyrighthouder is Brendan Koster. Op de site staat "open, vrij te gebruiken voor hobby" in plaats van "open source".
+
+### Oorspronkelijke afweging
 
 **Op dit moment staat er in BKOS-NUI geen licentiebestand.** Juridisch betekent dat "alle rechten voorbehouden": anderen mogen de code wel bekijken, maar officieel niet gebruiken. Een licentie is dus nodig voordat je bestanden deelt.
 
