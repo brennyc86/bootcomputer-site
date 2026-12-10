@@ -13,6 +13,10 @@ Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
 - `afbeeldingen/`: logo, schermafbeeldingen, foto's, schema's (bron-SVG in `afbeeldingen/bron/`). Schermafbeeldingen bij voorkeur 800×480 (JPEG, ~80% kwaliteit).
 - `.pages.yml`: formulierdefinitie voor Pages CMS. **Voeg je een veld toe aan `inhoud.json`, zet het er dan ook
   in.** Anders laat Pages CMS het veld bij de volgende bewerking weg.
+- `tools/maak_wp_home.py` + `tools/wp/`: de WordPress-versie (test.bootcomputer.nl, later bootcomputer.nl op de
+  eigen server). Het script zet `inhoud.json` om naar WordPress-blokken (klassen `bc-*`); `tools/wp/` bevat de Extra CSS,
+  globale stijlen, kop, voet, menu en `toepassen.php` (`wp eval-file`, met `BC_DIR` naar de map). Let op: de eigenaar
+  bewerkt de WordPress-pagina zelf; opnieuw genereren overschrijft zijn wijzigingen. Alleen op verzoek.
 - `docs/ADVIES.md`: het oorspronkelijke advies (hosting, DNS, licentie, naamswijziging).
 
 ## Regels
