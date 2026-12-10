@@ -1,6 +1,6 @@
 # AGENTS.md: de Bootcomputer-website aanpassen (voor elke AI)
 
-Dit is de productsite van **Bootcomputer** (voorheen BKOS), een open, niet-commercieel boordcomputerproject.
+Dit is de productsite van **Bootcomputer**, een open, niet-commercieel boordcomputerproject. De firmware die erop draait heet **BKOS**.
 De site draait op GitHub Pages (`https://brennyc86.github.io/bootcomputer-site/`, later `https://bootcomputer.nl`).
 Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
 
@@ -10,7 +10,7 @@ Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
 - `site.js`: zet de inhoud uit `inhoud.json` op de pagina. Haalt de nieuwste stabiele firmware op uit
   `https://raw.githubusercontent.com/brennyc86/BKOS-NUI/main/firmware/releases.json` (veld `url_s3`).
 - `stijl.css`: opmaak (kleuren uit het logo: groen `#1c4030`, goud `#d8c48e`).
-- `afbeeldingen/`: logo, schermafbeeldingen, foto's. Schermafbeeldingen bij voorkeur 800×480 (JPEG, ~80% kwaliteit).
+- `afbeeldingen/`: logo, schermafbeeldingen, foto's, schema's (bron-SVG in `afbeeldingen/bron/`). Schermafbeeldingen bij voorkeur 800×480 (JPEG, ~80% kwaliteit).
 - `.pages.yml`: formulierdefinitie voor Pages CMS. **Voeg je een veld toe aan `inhoud.json`, zet het er dan ook
   in.** Anders laat Pages CMS het veld bij de volgende bewerking weg.
 - `docs/ADVIES.md`: het oorspronkelijke advies (hosting, DNS, licentie, naamswijziging).
@@ -24,6 +24,14 @@ Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
 - Noem het project **niet "open source"** (de licentie is niet-commercieel). Zeg "open, vrij te gebruiken voor hobby".
   Licentie: software PolyForm Noncommercial 1.0.0, hardware en documentatie CC BY-NC-SA 4.0, commercieel alleen in
   overleg. Zie `LICENTIE.md`.
+- **Namen**: *Bootcomputer* is de naam van het hele project/product (hardware, firmware, apps, site). *BKOS*
+  (Brendan Koster OS) is de firmware en blijft zo heten; BKOS is géén oude naam van Bootcomputer. De oude projectnaam
+  was "boordcomputer": hooguit klein vermelden (één regel), niet prominent.
+- **Geen behuizingsmodellen** van de computer zelf publiceren (geen renders, STL's of beloftes daarover); de eigenaar
+  wil die niet openbaar. Losse onderdelen zoals de afdekplaat mogen wel.
+- Afbeeldingen: alleen echte schermafbeeldingen (uit de demo of de firmware-renderer `tools/test_bkos_scherm.js` in
+  BKOS-NUI), echte foto's of duidelijk schematische tekeningen (bron-SVG in `afbeeldingen/bron/`). Geen AI- of
+  stockbeelden die een echt product suggereren. Gebruik geen echte bootnaam in schermafbeeldingen (gebruik DEMO).
 - Namen van de telefoonkoppeling: **BKOS Offline connect** (via het netwerk van de boot, zonder internet) en
   **BKOS Online connect** (via internet; heette eerder BKOS Brug). Kort: BKOS Offline / BKOS Online. Benadruk dat de
   bootfuncties zonder internet blijven werken.

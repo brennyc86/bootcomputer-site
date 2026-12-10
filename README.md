@@ -1,6 +1,6 @@
 # bootcomputer-site
 
-Productwebsite van **Bootcomputer** (voorheen BKOS): een open, niet-commercieel boordcomputerproject,
+Productwebsite van **Bootcomputer** (met BKOS als firmware): een open, niet-commercieel boordcomputerproject,
 vrij te gebruiken voor hobby.
 Het project zit nog in de testfase.
 

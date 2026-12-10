@@ -38,10 +38,30 @@
 
     var fl = document.getElementById("functies-lijst");
     (d.functies || []).forEach(function (f) {
-      var k = el("article", "kaart");
+      var k = el("article", "kaart" + (f.afbeelding ? " met-beeld" : ""));
+      if (f.afbeelding) {
+        var fi = el("img");
+        fi.src = f.afbeelding; fi.alt = f.alt || ""; fi.loading = "lazy"; fi.width = 800; fi.height = 480;
+        k.appendChild(fi);
+      }
       k.appendChild(el("h3", "", f.titel));
       k.appendChild(el("p", "", f.tekst));
       fl.appendChild(k);
+    });
+
+    var nl = document.getElementById("namen-lijst");
+    (d.namen || []).forEach(function (n) {
+      var k = el("article", "kaart naam");
+      k.appendChild(el("h3", "", n.titel));
+      k.appendChild(el("p", "", n.tekst));
+      nl.appendChild(k);
+    });
+
+    [["connect-img", d.connect_afbeelding], ["hardware-img", d.hardware_afbeelding]].forEach(function (paar) {
+      var im = document.getElementById(paar[0]);
+      if (!im) return;
+      if (paar[1] && paar[1].bestand) { im.src = paar[1].bestand; im.alt = paar[1].alt || ""; }
+      else im.parentNode.style.display = "none";
     });
 
     var cl = document.getElementById("connect-lijst");

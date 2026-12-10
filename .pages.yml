@@ -37,6 +37,17 @@ content:
         fields:
           - { name: titel, label: Titel, type: string }
           - { name: tekst, label: Tekst, type: text }
+          - { name: afbeelding, label: Afbeelding, type: image }
+          - { name: alt, label: Omschrijving afbeelding voor schermlezers, type: string }
+      - { name: namen_titel, label: Titel namen (Bootcomputer en BKOS), type: string }
+      - name: namen
+        label: Namen uitgelegd
+        type: object
+        list: true
+        fields:
+          - { name: titel, label: Naam, type: string }
+          - { name: tekst, label: Uitleg, type: text }
+      - { name: namen_voorheen, label: "Kleine regel oude naam", type: string }
       - { name: connect_titel, label: Titel online/offline, type: string }
       - { name: connect_intro, label: Uitleg online/offline, type: text }
       - name: connect
@@ -46,6 +57,12 @@ content:
         fields:
           - { name: titel, label: Titel, type: string }
           - { name: tekst, label: Tekst, type: text }
+      - name: connect_afbeelding
+        label: Schema online/offline
+        type: object
+        fields:
+          - { name: bestand, label: Afbeelding, type: image }
+          - { name: alt, label: Omschrijving voor schermlezers, type: string }
       - { name: schermen_titel, label: Titel schermafbeeldingen, type: string }
       - name: schermen
         label: Schermafbeeldingen
@@ -56,6 +73,12 @@ content:
           - { name: onderschrift, label: Onderschrift, type: string }
       - { name: hardware_titel, label: Titel hardware, type: string }
       - { name: hardware, label: Hardware (regels), type: string, list: true }
+      - name: hardware_afbeelding
+        label: Schema hardware
+        type: object
+        fields:
+          - { name: bestand, label: Afbeelding, type: image }
+          - { name: alt, label: Omschrijving voor schermlezers, type: string }
       - { name: downloads_titel, label: Titel downloads, type: string }
       - { name: downloads_intro, label: Inleiding downloads, type: text }
       - name: downloads

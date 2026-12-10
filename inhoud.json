@@ -1,6 +1,6 @@
 {
   "naam": "Bootcomputer",
-  "ondertitel": "voorheen BKOS",
+  "ondertitel": "De open boordcomputer voor je boot, met BKOS als firmware",
   "pitch": "Een open boordcomputer voor je boot, vrij te gebruiken voor hobby. Verlichting, schakelpaneel, weer, getij en stroming op één 7-inch aanraakscherm. Te bedienen vanaf je telefoon, met én zonder internet.",
   "banner": "In testfase. Bootcomputer is een open, niet-commercieel hobbyproject: vrij te gebruiken voor je eigen boot en hobby. Er is geen kant-en-klaar product te koop en gebruik is op eigen risico.",
   "hero_knoppen": [
@@ -23,37 +23,69 @@
   "functies": [
     {
       "titel": "Schakelpaneel en verlichting",
-      "tekst": "Binnen- en buitenverlichting, wit of rood nachtlicht, apparaten zoals 230V, water en USB. Met ALLES AAN/UIT voor de kajuit."
+      "tekst": "Binnen- en buitenverlichting, wit of rood nachtlicht, apparaten zoals 230V, water en USB. Met ALLES AAN/UIT voor de kajuit.",
+      "afbeelding": "afbeeldingen/scherm-hoofdscherm.jpg",
+      "alt": "Hoofdscherm met knoppen voor verlichting en apparaten"
     },
     {
       "titel": "Vaarmodus en lantaarns",
-      "tekst": "Kies haven, zeilen, motor of anker; de navigatieverlichting volgt de vaarmodus en kan automatisch aan als het donker wordt."
+      "tekst": "Kies haven, zeilen, motor of anker; de navigatieverlichting volgt de vaarmodus en kan automatisch aan als het donker wordt.",
+      "afbeelding": "afbeeldingen/demo-boot-nacht-motor.jpg",
+      "alt": "Tekening uit de demo: de boot 's nachts op de motor, met de bijbehorende lantaarns aan"
     },
     {
       "titel": "Weer, getij en stroming",
-      "tekst": "Weersverwachting, getijden en een vaartijdplanner die rekening houdt met de stroming tussen havens in Nederland en België."
+      "tekst": "Weersverwachting, getijden en een vaartijdplanner die rekening houdt met de stroming tussen havens in Nederland en België.",
+      "afbeelding": "afbeeldingen/scherm-getij.jpg",
+      "alt": "Getijdenscherm met hoog- en laagwater voor de komende dagen"
     },
     {
       "titel": "BKOS Offline en Online connect",
-      "tekst": "Bedien je boot vanaf je telefoon. Via het netwerk van de boot zelf (Offline connect) of van overal via internet (Online connect), beveiligd met een pincode."
+      "tekst": "Bedien je boot vanaf je telefoon. Via het netwerk van de boot zelf (Offline connect) of van overal via internet (Online connect), beveiligd met een pincode.",
+      "afbeelding": "afbeeldingen/telefoon-bediening.jpg",
+      "alt": "Het bedieningsscherm van de boot op een telefoon"
     },
     {
       "titel": "Uitbreidbare in- en uitgangen",
-      "tekst": "IO-modules met een eigen microcontroller schakelen lampen en lezen schakelaars. Ingangen worden nooit als uitgang aangestuurd."
+      "tekst": "IO-modules met een eigen microcontroller schakelen lampen en lezen schakelaars. Ingangen worden nooit als uitgang aangestuurd.",
+      "afbeelding": "afbeeldingen/scherm-netwerk.jpg",
+      "alt": "Netwerkscherm met gekoppelde modules, zoals stuurstand, kajuit en voorpiek"
     },
     {
       "titel": "Victron uitlezen",
-      "tekst": "Accu, zonnelader en omvormer van Victron worden via Bluetooth meegelezen, zonder extra kabels."
+      "tekst": "Accu, zonnelader en omvormer van Victron worden via Bluetooth meegelezen, zonder extra kabels.",
+      "afbeelding": "afbeeldingen/scherm-victron.jpg",
+      "alt": "Victron-scherm met zonnelader en accumonitor"
     },
     {
       "titel": "Apps",
-      "tekst": "Een kleine appwinkel met Lua-apps, zoals een fotolijst, schaak, dam en zeeslag. Iedereen kan een app maken en aanbieden."
+      "tekst": "Een kleine appwinkel met Lua-apps, zoals een fotolijst, schaak, dam en zeeslag. Iedereen kan een app maken en aanbieden.",
+      "afbeelding": "afbeeldingen/scherm-apps.jpg",
+      "alt": "Appscherm met klok, schaakspel, zeeslag en de appwinkel"
     },
     {
       "titel": "Draadloze updates",
-      "tekst": "Nieuwe versies komen draadloos binnen, met een stabiel en een testkanaal. Een herstelmenu bij het opstarten helpt als iets misgaat."
+      "tekst": "Nieuwe versies komen draadloos binnen, met een stabiel en een testkanaal. Een herstelmenu bij het opstarten helpt als iets misgaat.",
+      "afbeelding": "afbeeldingen/scherm-instellingen.jpg",
+      "alt": "Instellingenscherm met onder meer backup en updates"
     }
   ],
+  "namen_titel": "Bootcomputer en BKOS",
+  "namen": [
+    {
+      "titel": "Bootcomputer",
+      "tekst": "De naam van het hele project: het scherm, de IO-modules, de printplaten, de apps en deze website."
+    },
+    {
+      "titel": "BKOS",
+      "tekst": "De firmware die op het scherm draait (Brendan Koster OS). BKOS blijft zo heten en wordt als eigen project verder ontwikkeld."
+    },
+    {
+      "titel": "BKOS Offline en Online connect",
+      "tekst": "De bediening vanaf je telefoon: aan boord via het netwerk van de boot (Offline connect), of van overal via internet (Online connect)."
+    }
+  ],
+  "namen_voorheen": "Voorheen heette het project 'boordcomputer'.",
   "connect_titel": "Werkt ook zonder internet",
   "connect_intro": "Een gewoon smarthome-systeem werkt alleen online: valt het internet weg, dan heb je niks. Aan boord is internet vaak traag of afwezig. Daarom werkt alles van Bootcomputer gewoon aan boord: verlichting, schakelaars, instellingen en het scherm hebben geen internet nodig. Je telefoon koppelt op twee manieren. Het is steeds dezelfde verbinding en hetzelfde bedieningsscherm, alleen met of zonder internet.",
   "connect": [
@@ -66,28 +98,41 @@
       "tekst": "Dezelfde bediening, maar dan via internet, voor als je niet aan boord bent: kijk of de lampen uit zijn of schakel iets aan of uit. Voorheen heette dit BKOS Brug. Valt het internet weg, dan blijft de boot gewoon werken."
     }
   ],
+  "connect_afbeelding": {
+    "bestand": "afbeeldingen/schema-verbinding.jpg",
+    "alt": "Schema: aan boord bedien je alles via de wifi van de boot (BKOS Offline connect); van buitenaf via internet (BKOS Online connect)"
+  },
   "schermen_titel": "Zo ziet het eruit",
   "schermen": [
     {
-      "bestand": "afbeeldingen/scherm-huispaneel.jpg",
-      "onderschrift": "Huispaneel: verlichting en apparaten"
+      "bestand": "afbeeldingen/scherm-hoofdscherm-nacht.jpg",
+      "onderschrift": "Hoofdscherm 's avonds: vaarmodus motor, lantaarns automatisch aan"
     },
     {
-      "bestand": "",
-      "onderschrift": "Hoofdscherm met vaarmodus (afbeelding volgt)"
+      "bestand": "afbeeldingen/scherm-weer.jpg",
+      "onderschrift": "Weer: verwachting voor de komende dagen en daglicht"
     },
     {
-      "bestand": "",
-      "onderschrift": "Weer, getij en stroming (afbeelding volgt)"
+      "bestand": "afbeeldingen/scherm-bericht.jpg",
+      "onderschrift": "Bericht aan de eigenaar: een voorbijganger kan een kort bericht sturen, zoals 'je lijn hangt los'"
+    },
+    {
+      "bestand": "afbeeldingen/demo-boot-nacht-zeilen.jpg",
+      "onderschrift": "Uit de demo: de boot 's nachts onder zeil, met navigatieverlichting"
     }
   ],
   "hardware_titel": "Hardware",
   "hardware": [
     "7-inch ESP32-S3-aanraakscherm (800 × 480). Dit is het platform dat nu getest wordt.",
-    "IO-modules met een ATtiny3217 voor het schakelen van lampen en het lezen van schakelaars.",
+    "IO-modules met een ATtiny3217, via een kabel verbonden met het scherm, voor het schakelen van lampen en het lezen van schakelaars.",
+    "Extra schermen (bijvoorbeeld bij het stuur) praten draadloos mee met het hoofdscherm.",
     "Kleinere schermen (2,8 en 4 inch) en de Raspberry Pi Pico draaien experimenteel mee, maar worden nu niet getest.",
-    "Printplaten (gerberbestanden) en een 3D-printbare behuizing volgen."
+    "De printplaten (gerberbestanden) worden gedeeld zodra ze klaar zijn."
   ],
+  "hardware_afbeelding": {
+    "bestand": "afbeeldingen/schema-hardware.jpg",
+    "alt": "Schema: het 7-inch scherm stuurt bedrade IO-modules aan, leest Victron via Bluetooth en werkt samen met extra schermen en je telefoon"
+  },
   "downloads_titel": "Downloads",
   "downloads_intro": "Alles is gratis te downloaden. De firmware zet je het makkelijkst op het scherm met de web-installer in Chrome of Edge, via een USB-kabel.",
   "downloads": [
@@ -133,7 +178,7 @@
   "meedoen": "Alle broncode staat openbaar op GitHub. Fout gevonden of een idee? Maak een issue aan. Wil je een app maken, lees dan de app-handleiding.",
   "meedoen_links": [
     {
-      "tekst": "Broncode van de firmware",
+      "tekst": "Broncode van BKOS (de firmware)",
       "link": "https://github.com/brennyc86/BKOS-NUI"
     },
     {
@@ -150,7 +195,7 @@
     }
   ],
   "licentie_titel": "Licentie",
-  "licentie": "Bootcomputer is open en vrij te gebruiken voor hobby en ander niet-commercieel gebruik: gebruiken, bestuderen, aanpassen en delen mag, met bronvermelding. De software valt onder de PolyForm Noncommercial 1.0.0-licentie. Hardware-ontwerpen (printplaten, schema's, tekeningen) en documentatie vallen onder Creative Commons BY-NC-SA 4.0. Commercieel gebruik, zoals verkopen, inbouwen in een product of betaald installeren, kan alleen in overleg met een aparte licentie.",
+  "licentie": "Bootcomputer, met de firmware BKOS, is open en vrij te gebruiken voor hobby en ander niet-commercieel gebruik: gebruiken, bestuderen, aanpassen en delen mag, met bronvermelding. De software valt onder de PolyForm Noncommercial 1.0.0-licentie. Hardware-ontwerpen (printplaten, schema's, tekeningen) en documentatie vallen onder Creative Commons BY-NC-SA 4.0. Commercieel gebruik, zoals verkopen, inbouwen in een product of betaald installeren, kan alleen in overleg met een aparte licentie.",
   "licentie_links": [
     {
       "tekst": "Licentie in gewone taal",
@@ -171,6 +216,6 @@
   ],
   "disclaimer_titel": "Disclaimer",
   "disclaimer": "Bootcomputer is in ontwikkeling en wordt nog getest. Gebruik is op eigen risico. Het is geen vervanging van goedgekeurde navigatie- of veiligheidsapparatuur, en werk aan de elektrische installatie van je boot laat je bij twijfel over aan een vakman. De software en bestanden worden geleverd zonder enige garantie.",
-  "privacy": "Deze website gebruikt geen cookies en geen tracking. Hij wordt gehost door GitHub, dat zoals elke host de IP-adressen van bezoekers verwerkt.",
-  "voettekst": "Bootcomputer is een open, niet-commercieel project van Brendan Koster."
+  "privacy": "Deze website gebruikt geen cookies en geen tracking. Zoals elke webserver verwerkt de host de IP-adressen van bezoekers.",
+  "voettekst": "Bootcomputer is een open, niet-commercieel project van Brendan Koster. BKOS is de firmware van Bootcomputer."
 }

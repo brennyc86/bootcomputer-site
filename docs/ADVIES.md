@@ -101,6 +101,10 @@ De site zegt nu "open-source, niet-commercieel hobbyproject". Kies je route B, d
 
 ## 7. Naamswijziging BKOS → Bootcomputer
 
+> **Bijgewerkt 10 dec 2026 (besluit Brendan):** er is géén naamswijziging van BKOS. *Bootcomputer* is de naam van het
+> project/product; *BKOS* blijft de naam van de firmware die erop draait, en het project BKOS blijft bestaan. De oude
+> projectnaam was "boordcomputer". De stappen hieronder over het hernoemen van BKOS zijn daarmee vervallen.
+
 De naam zit op veel plekken. **Doe het stap voor stap:**
 
 1. **Nu: alleen de merknaam en de website.** De site heet "Bootcomputer (voorheen BKOS)". Er verandert niets aan de firmware, er gaan geen links stuk en er is geen risico.

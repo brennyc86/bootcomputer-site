@@ -50,13 +50,24 @@ h3 { font-size: 1.08rem; margin: 0 0 6px; color: var(--goud); }
 .kaart { background: var(--vlak); border: 1px solid var(--rand); border-radius: 12px; padding: 18px; }
 .kaart p { margin: 0; color: #d3ddd7; font-size: .97rem; }
 .twee { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.drie { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.een { grid-template-columns: 1fr; }
+.met-beeld { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.met-beeld img { aspect-ratio: 5 / 3; width: 100%; object-fit: cover; border-bottom: 1px solid var(--rand); }
+.met-beeld h3 { margin: 14px 18px 6px; }
+.met-beeld p { margin: 0 18px 18px; }
+.naam { border-top: 3px solid var(--goud); }
+.klein { font-size: .92rem; margin-top: 14px; }
+.naast { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; align-items: start; }
+.schema { margin: 0; }
+.schema img { border-radius: 12px; border: 1px solid var(--rand); }
 .connect { border-left: 3px solid var(--goud); }
 .download { display: flex; flex-direction: column; gap: 12px; }
 .download p { flex: 1; }
 .download .knop { align-self: flex-start; }
 .meta { color: var(--meta); }
 
-.schermen { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.schermen { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
 .scherm-fig { margin: 0; }
 .scherm-fig img, .plek { border-radius: 10px; border: 1px solid var(--rand); aspect-ratio: 5 / 3; width: 100%; object-fit: cover; }
 .plek { display: flex; align-items: center; justify-content: center; color: var(--meta); background: repeating-linear-gradient(45deg, #10221a, #10221a 12px, #0d1d16 12px, #0d1d16 24px); }
@@ -73,6 +84,7 @@ figcaption { color: var(--meta); font-size: .92rem; margin-top: 8px; }
 @media (max-width: 800px) {
   .hero { padding-top: 32px; }
   .hero-rij { grid-template-columns: 1fr; gap: 28px; }
+  .naast { grid-template-columns: 1fr; }
   .kop nav { gap: 12px; }
   .kop nav a { font-size: .88rem; }
 }
