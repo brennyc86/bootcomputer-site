@@ -1,7 +1,7 @@
 {
   "naam": "Bootcomputer",
   "ondertitel": "met BKOS als firmware",
-  "pitch": "Een open boordcomputer voor je boot, vrij te gebruiken voor hobby. Verlichting, schakelpaneel, weer, getij en stroming op één 7-inch aanraakscherm. Te bedienen vanaf je telefoon, met én zonder internet.",
+  "pitch": "Een open boordcomputer voor je boot, vrij te gebruiken voor hobby. Verlichting, schakelpaneel, weer, getij en stroming op één 7-inch aanraakscherm. Te bedienen vanaf je telefoon, met én zonder internet. En is er iets aan de hand, dan krijg je een WhatsApp-bericht.",
   "banner": "In testfase. Bootcomputer is een open, niet-commercieel hobbyproject: vrij te gebruiken voor je eigen boot en hobby. Er is geen kant-en-klaar product te koop en gebruik is op eigen risico.",
   "hero_knoppen": [
     {
@@ -28,6 +28,12 @@
       "alt": "Hoofdscherm met knoppen voor verlichting en apparaten"
     },
     {
+      "titel": "Meldingen via WhatsApp",
+      "tekst": "Bij een alarm, een bericht van een voorbijganger of als teken van leven stuurt de Bootcomputer je een WhatsApp-bericht via CallMeBot. Zo hoor je op tijd dat er iets mis is.",
+      "afbeelding": "afbeeldingen/schema-meldingen.jpg",
+      "alt": "Schematische tekening: de Bootcomputer stuurt via internet en CallMeBot berichten naar een telefoon, zoals 'DEMO: BILGEPOMP AAN'"
+    },
+    {
       "titel": "Vaarmodus en lantaarns",
       "tekst": "Kies haven, zeilen, motor of anker; de navigatieverlichting volgt de vaarmodus en kan automatisch aan als het donker wordt.",
       "afbeelding": "afbeeldingen/demo-boot-nacht-motor.jpg",
@@ -41,21 +47,15 @@
     },
     {
       "titel": "BKOS Offline en Online connect",
-      "tekst": "Bedien je boot vanaf je telefoon. Via het netwerk van de boot zelf (Offline connect) of van overal via internet (Online connect), beveiligd met een pincode.",
+      "tekst": "Bedien je boot vanaf je telefoon, met hetzelfde scherm als aan boord. Via het netwerk van de boot zelf (Offline connect) of via internet (Online connect, alleen als de boot ook internet heeft). Beveiligd met een pincode.",
       "afbeelding": "afbeeldingen/telefoon-bediening.jpg",
-      "alt": "Het bedieningsscherm van de boot op een telefoon"
+      "alt": "Het bedieningsscherm van de boot op een telefoon: hetzelfde scherm bij BKOS Offline connect en BKOS Online connect"
     },
     {
       "titel": "Uitbreidbare in- en uitgangen",
       "tekst": "IO-modules met een eigen microcontroller schakelen lampen en lezen schakelaars. Ingangen worden nooit als uitgang aangestuurd.",
       "afbeelding": "afbeeldingen/scherm-netwerk.jpg",
       "alt": "Netwerkscherm met gekoppelde modules, zoals stuurstand, kajuit en voorpiek"
-    },
-    {
-      "titel": "Victron uitlezen",
-      "tekst": "Accu, zonnelader en omvormer van Victron worden via Bluetooth meegelezen, zonder extra kabels.",
-      "afbeelding": "afbeeldingen/scherm-victron.jpg",
-      "alt": "Victron-scherm met zonnelader en accumonitor"
     },
     {
       "titel": "Apps",
@@ -82,12 +82,12 @@
     },
     {
       "titel": "BKOS Offline en Online connect",
-      "tekst": "De bediening vanaf je telefoon: aan boord via het netwerk van de boot (Offline connect), of van overal via internet (Online connect)."
+      "tekst": "De bediening vanaf je telefoon: aan boord via het netwerk van de boot (Offline connect), of van overal via internet als de boot ook met internet verbonden is (Online connect)."
     }
   ],
   "namen_voorheen": "Voorheen heette het project 'boordcomputer'.",
   "connect_titel": "Werkt ook zonder internet",
-  "connect_intro": "Een gewoon smarthome-systeem werkt alleen online: valt het internet weg, dan heb je niks. Aan boord is internet vaak traag of afwezig. Daarom werkt alles van Bootcomputer gewoon aan boord: verlichting, schakelaars, instellingen en het scherm hebben geen internet nodig. Je telefoon koppelt op twee manieren. Het is steeds dezelfde verbinding en hetzelfde bedieningsscherm, alleen met of zonder internet.",
+  "connect_intro": "Een gewoon smarthome-systeem werkt alleen online: valt het internet weg, dan heb je niks. Aan boord is internet vaak traag of afwezig. Daarom werkt alles van Bootcomputer gewoon aan boord: verlichting, schakelaars, instellingen en het scherm hebben geen internet nodig. Je telefoon koppelt op twee manieren. Je ziet steeds hetzelfde scherm als op de Bootcomputer zelf, alleen met of zonder internet.",
   "connect": [
     {
       "titel": "BKOS Offline connect",
@@ -95,12 +95,38 @@
     },
     {
       "titel": "BKOS Online connect",
-      "tekst": "Dezelfde bediening, maar dan via internet, voor als je niet aan boord bent: kijk of de lampen uit zijn of schakel iets aan of uit. Voorheen heette dit BKOS Brug. Valt het internet weg, dan blijft de boot gewoon werken."
+      "tekst": "Hetzelfde scherm, maar dan via internet, voor als je niet aan boord bent: kijk of de lampen uit zijn of schakel iets aan of uit. Dit werkt alleen als de boot zelf ook met internet verbonden is, bijvoorbeeld via de wifi in de haven of een mobiele router aan boord. Valt het internet weg, dan blijft de boot gewoon werken. Voorheen heette dit BKOS Brug."
     }
   ],
   "connect_afbeelding": {
     "bestand": "afbeeldingen/schema-verbinding.jpg",
-    "alt": "Schema: aan boord bedien je alles via de wifi van de boot (BKOS Offline connect); van buitenaf via internet (BKOS Online connect)"
+    "alt": "Schema: aan boord bedien je alles via de wifi van de boot (BKOS Offline connect); van buitenaf via internet (BKOS Online connect), alleen als de boot ook internet heeft. Op beide telefoons staat hetzelfde scherm."
+  },
+  "meldingen_titel": "Op tijd gewaarschuwd via WhatsApp",
+  "meldingen_intro": "De Bootcomputer kan je zelf een WhatsApp-bericht sturen als er iets aan de hand is. Zo hoor je het snel, ook als je niet aan boord bent. De berichten gaan via CallMeBot, een dienst die berichten doorstuurt naar WhatsApp. Signal kan ook.",
+  "meldingen": [
+    {
+      "titel": "Alarm van een sensor of schakelaar",
+      "tekst": "Per ingang kies je of je een bericht krijgt als die aan gaat, uit gaat of allebei. Bijvoorbeeld als de bilgepomp aanslaat of de motor start."
+    },
+    {
+      "titel": "Bericht van een voorbijganger",
+      "tekst": "Iemand op de steiger kan via het scherm of de wifi van de boot een kort bericht sturen, zoals 'je lijn hangt los'. Een noodbericht, zoals 'het regent in', komt binnen als alarm."
+    },
+    {
+      "titel": "Teken van leven",
+      "tekst": "Als je wilt een bericht bij het opstarten, en elke dag of week een kort 'systeem OK'. Blijft dat weg, dan weet je dat er iets mis is."
+    },
+    {
+      "titel": "Meer ontvangers",
+      "tekst": "Naast de eigenaar kunnen nog vier mensen berichten krijgen, zoals een buurman of de havenmeester. Per persoon kies je welke berichten."
+    }
+  ],
+  "meldingen_let_op_titel": "Internet aan boord nodig",
+  "meldingen_let_op": "Een bericht gaat alleen weg als de boot met internet verbonden is, bijvoorbeeld via de wifi in de haven of een mobiele router aan boord. Meldingen zet je zelf aan: je vraagt één keer een persoonlijke code aan bij CallMeBot en vult die in op het scherm, of je plakt hem vanaf je telefoon in de instellingen.",
+  "meldingen_afbeelding": {
+    "bestand": "afbeeldingen/schema-meldingen.jpg",
+    "alt": "Schema: de Bootcomputer stuurt via internet en CallMeBot berichten naar je telefoon, zoals 'DEMO: systeem OK' en 'DEMO: BILGEPOMP AAN'"
   },
   "schermen_titel": "Zo ziet het eruit",
   "schermen": [
@@ -131,7 +157,7 @@
   ],
   "hardware_afbeelding": {
     "bestand": "afbeeldingen/schema-hardware.jpg",
-    "alt": "Schema: het 7-inch scherm stuurt bedrade IO-modules aan, leest Victron via Bluetooth en werkt samen met extra schermen en je telefoon"
+    "alt": "Schema: het 7-inch scherm stuurt bedrade IO-modules aan, werkt samen met extra schermen en je telefoon, en stuurt meldingen via WhatsApp"
   },
   "downloads_titel": "Downloads",
   "downloads_intro": "Alles is gratis te downloaden. De firmware zet je het makkelijkst op het scherm met de web-installer in Chrome of Edge, via een USB-kabel.",
@@ -157,7 +183,7 @@
     },
     {
       "titel": "BKOS Online connect",
-      "tekst": "De app om je boot via internet te bedienen. Aan boord heb je die niet nodig: dan open je het bedieningsscherm via het netwerk van de boot (Offline connect).",
+      "tekst": "De app om je boot via internet te bedienen. Dat werkt alleen als de boot zelf ook met internet verbonden is. Aan boord heb je de app niet nodig: dan open je het bedieningsscherm via het netwerk van de boot (Offline connect).",
       "link": "https://brennyc86.github.io/bkos/",
       "knop": "Open de app"
     },

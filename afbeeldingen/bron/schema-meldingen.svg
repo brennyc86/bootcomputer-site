@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Schema: de Bootcomputer stuurt via internet en CallMeBot een WhatsApp-bericht naar je telefoon</title>
+  <defs>
+    <radialGradient id="g" cx="30%" cy="30%" r="80%"><stop offset="0" stop-color="#1c4030"/><stop offset="1" stop-color="#0b1a14"/></radialGradient>
+    <marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d8c48e"/></marker>
+  </defs>
+  <rect width="800" height="480" rx="18" fill="url(#g)"/>
+  <text x="40" y="52" fill="#d8c48e" font-size="20" font-weight="700">Op tijd gewaarschuwd</text>
+  <text x="40" y="74" fill="#a9bcb2" font-size="14">de Bootcomputer stuurt je zelf een WhatsApp-bericht</text>
+  <!-- scherm -->
+  <rect x="40" y="100" width="210" height="130" rx="10" fill="#050a08" stroke="#24443a" stroke-width="2"/>
+  <rect x="50" y="110" width="190" height="110" rx="4" fill="#0f2a22"/>
+  <g fill="#1f4a3a"><rect x="58" y="118" width="40" height="30" rx="3"/><rect x="104" y="118" width="40" height="30" rx="3" fill="#2f7a3a"/><rect x="150" y="118" width="40" height="30" rx="3"/><rect x="196" y="118" width="36" height="30" rx="3" fill="#2f7a3a"/>
+  <rect x="58" y="154" width="86" height="26" rx="3"/><rect x="150" y="154" width="82" height="26" rx="3"/><rect x="58" y="186" width="174" height="26" rx="3" fill="#163b2e"/></g>
+  <text x="145" y="252" fill="#eef2ee" font-size="15" font-weight="700" text-anchor="middle">Bootcomputer</text>
+  <!-- aanleidingen -->
+  <g font-size="13" fill="#d3ddd7">
+    <circle cx="50" cy="290" r="5" fill="#f2b84b"/><text x="64" y="295">alarm van een sensor of schakelaar,</text>
+    <text x="64" y="313" fill="#a9bcb2">bijvoorbeeld de bilgepomp</text>
+    <circle cx="50" cy="341" r="5" fill="#f2b84b"/><text x="64" y="346">bericht van een voorbijganger</text>
+    <circle cx="50" cy="374" r="5" fill="#f2b84b"/><text x="64" y="379">teken van leven: 'systeem OK'</text>
+    <circle cx="50" cy="407" r="5" fill="#f2b84b"/><text x="64" y="412">tot 4 extra ontvangers</text>
+  </g>
+  <!-- internet + CallMeBot -->
+  <path d="M254 165 C 300 165, 320 170, 338 182" fill="none" stroke="#d8c48e" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#pijl)"/>
+  <path d="M342 210 a26 26 0 0 1 44 -20 a32 32 0 0 1 58 10 a22 22 0 0 1 4 44 h-102 a22 22 0 0 1 -4 -34 z" fill="#12261d" stroke="#a9bcb2" stroke-width="2"/>
+  <text x="397" y="222" fill="#eef2ee" font-size="13" text-anchor="middle">internet</text>
+  <text x="397" y="238" fill="#a9bcb2" font-size="11" text-anchor="middle">CallMeBot</text>
+  <path d="M452 214 C 480 214, 500 210, 526 200" fill="none" stroke="#d8c48e" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#pijl)"/>
+  <text x="397" y="284" fill="#f2b84b" font-size="12.5" font-weight="600" text-anchor="middle">alleen als de boot</text>
+  <text x="397" y="300" fill="#f2b84b" font-size="12.5" font-weight="600" text-anchor="middle">internet heeft</text>
+  <!-- telefoon -->
+  <rect x="530" y="22" width="230" height="436" rx="26" fill="#050a08" stroke="#a9bcb2" stroke-width="2"/>
+  <rect x="542" y="46" width="206" height="392" rx="6" fill="#0d1f18"/>
+  <rect x="542" y="46" width="206" height="40" rx="6" fill="#163b2e"/><rect x="542" y="70" width="206" height="16" fill="#163b2e"/>
+  <circle cx="564" cy="66" r="11" fill="#2f7a3a"/><text x="584" y="71" fill="#eef2ee" font-size="14" font-weight="700">CallMeBot</text>
+  <g font-size="13">
+    <rect x="552" y="100" width="146" height="46" rx="10" fill="#1f4a3a"/>
+    <text x="562" y="120" fill="#eef2ee">DEMO: systeem OK</text><text x="688" y="138" fill="#a9bcb2" font-size="10" text-anchor="end">09:00</text>
+    <rect x="552" y="160" width="184" height="46" rx="10" fill="#1f4a3a" stroke="#f2b84b" stroke-width="1.5"/>
+    <text x="562" y="180" fill="#eef2ee">DEMO: BILGEPOMP AAN</text><text x="726" y="198" fill="#a9bcb2" font-size="10" text-anchor="end">14:32</text>
+    <rect x="552" y="220" width="176" height="62" rx="10" fill="#1f4a3a"/>
+    <text x="562" y="240" fill="#eef2ee">DEMO - Piet: Je lijn</text><text x="562" y="257" fill="#eef2ee">hangt los</text><text x="718" y="274" fill="#a9bcb2" font-size="10" text-anchor="end">14:35</text>
+    <rect x="552" y="296" width="184" height="46" rx="10" fill="#1f4a3a"/>
+    <text x="562" y="316" fill="#eef2ee">DEMO: BILGEPOMP UIT</text><text x="726" y="334" fill="#a9bcb2" font-size="10" text-anchor="end">14:41</text>
+  </g>
+</svg>

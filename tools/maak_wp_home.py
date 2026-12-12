@@ -84,10 +84,10 @@ def buttons(knoppen):
     return blk("buttons", None, '<div class="wp-block-buttons">' + "\n".join(knoppen) + "</div>")
 
 
-def lijst(items, cls=None, links=False):
+def lijst(items, cls=None, links=False, html=False):
     li = []
     for it in items:
-        inner = f'<a href="{ea(it["link"])}">{e(it["tekst"])}</a>' if links else e(it)
+        inner = f'<a href="{ea(it["link"])}">{e(it["tekst"])}</a>' if links else (it if html else e(it))
         li.append(blk("list-item", None, f"<li>{inner}</li>"))
     attrs = {"className": cls} if cls else None
     ulcls = "wp-block-list" + (f" {cls}" if cls else "")
@@ -134,6 +134,16 @@ ca = d["connect_afbeelding"]
 uit.append(group([heading(d["connect_titel"]), para(d["connect_intro"]),
                   columns([ck, [image(ca["bestand"], ca["alt"], cls="bc-schema")]], va="top")],
                  cls="bc-sectie", anchor="connect", layout=CON))
+
+# Meldingen via WhatsApp (CallMeBot)
+if d.get("meldingen"):
+    mi = [f"<strong>{e(m['titel'])}.</strong> {e(m['tekst'])}" for m in d["meldingen"]]
+    links_kol = [lijst(mi, html=True),
+                 group([heading(d["meldingen_let_op_titel"], 3), para(d["meldingen_let_op"])], cls="bc-kaart bc-connect")]
+    ma = d["meldingen_afbeelding"]
+    uit.append(group([heading(d["meldingen_titel"]), para(d["meldingen_intro"]),
+                      columns([links_kol, [image(ma["bestand"], ma["alt"], cls="bc-schema")]], va="top")],
+                     cls="bc-sectie", anchor="meldingen", layout=CON))
 
 # Zo ziet het eruit
 fig = [image(s["bestand"], s["onderschrift"], caption=s["onderschrift"]) for s in d["schermen"] if s.get("bestand")]

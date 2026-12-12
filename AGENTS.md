@@ -38,8 +38,18 @@ Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
   stockbeelden die een echt product suggereren. Gebruik geen echte bootnaam in schermafbeeldingen (gebruik DEMO).
 - Namen van de telefoonkoppeling: **BKOS Offline connect** (via het netwerk van de boot, zonder internet) en
   **BKOS Online connect** (via internet; heette eerder BKOS Brug). Kort: BKOS Offline / BKOS Online. Benadruk dat de
-  bootfuncties zonder internet blijven werken.
+  bootfuncties zonder internet blijven werken. Zet bij BKOS Online connect altijd dat het **alleen werkt als de boot
+  zelf ook met internet verbonden is**. Op de telefoon zie je bij Offline én Online hetzelfde scherm als op de
+  Bootcomputer; teken de telefoons in schema's daarom gelijk.
+- **Victron niet noemen** (besluit eigenaar, 12 dec 2026: die koppeling werkt nog niet goed genoeg). Ook niet in
+  schema's of schermafbeeldingen: het hoofdscherm toont dan onderaan een regel ACCU/ZON/DAG; maak schermafbeeldingen
+  uit `app/demo.html` (BKOS-NUI) zonder het `vic`-veld in het `ui`-bericht.
+- **Meldingen via WhatsApp (CallMeBot)** zijn een hoofdonderdeel (sectie `meldingen`). Bron in de firmware:
+  `melding.h/.ino`, `bericht.ino`, `io.ino` (melding per ingang). Zeg erbij dat een bericht alleen weggaat als de boot
+  internet heeft en dat meldingen standaard uit staan (eigen CallMeBot-code nodig). Signal kan ook.
 - Beweer niets over functies wat de firmware niet doet. Bron: `CLAUDE.md` en `docs/` in `brennyc86/BKOS-NUI`.
+- Schema's: bron-SVG in `afbeeldingen/bron/`, als JPEG 1200 × 720 (SVG 800 × 480 op 1,5×, bijvoorbeeld met headless
+  Chrome `--window-size=800,480 --force-device-scale-factor=1.5 --screenshot`).
 - Pas het `CNAME`-bestand alleen aan op verzoek van de eigenaar (dit bepaalt het domein).
 - Geen build-stap, frameworks of npm toevoegen; de site moet met gewone bestanden blijven werken.
 

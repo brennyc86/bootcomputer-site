@@ -17,7 +17,7 @@
     <rect x="470" y="40" width="290" height="70" rx="10" fill="#12261d" stroke="#24443a" stroke-width="2"/>
     <rect x="486" y="56" width="38" height="38" rx="4" fill="#1c4030" stroke="#d8c48e"/><g stroke="#d8c48e" stroke-width="2"><line x1="492" y1="56" x2="492" y2="50"/><line x1="500" y1="56" x2="500" y2="50"/><line x1="508" y1="56" x2="508" y2="50"/><line x1="516" y1="56" x2="516" y2="50"/><line x1="492" y1="94" x2="492" y2="100"/><line x1="500" y1="94" x2="500" y2="100"/><line x1="508" y1="94" x2="508" y2="100"/><line x1="516" y1="94" x2="516" y2="100"/></g>
     <text x="540" y="70" fill="#eef2ee" font-weight="700" font-size="15">IO-module</text>
-    <text x="540" y="90" fill="#a9bcb2" font-size="13">ATtiny3217 · lampen en schakelaars</text>
+    <text x="540" y="90" fill="#a9bcb2" font-size="12.5">ATtiny3217 · lampen, schakelaars</text>
     <rect x="470" y="130" width="290" height="70" rx="10" fill="#12261d" stroke="#24443a" stroke-width="2"/>
     <rect x="486" y="146" width="38" height="38" rx="4" fill="#1c4030" stroke="#d8c48e"/><g stroke="#d8c48e" stroke-width="2"><line x1="492" y1="146" x2="492" y2="140"/><line x1="500" y1="146" x2="500" y2="140"/><line x1="508" y1="146" x2="508" y2="140"/><line x1="516" y1="146" x2="516" y2="140"/><line x1="492" y1="184" x2="492" y2="190"/><line x1="500" y1="184" x2="500" y2="190"/><line x1="508" y1="184" x2="508" y2="190"/><line x1="516" y1="184" x2="516" y2="190"/></g>
     <text x="540" y="160" fill="#eef2ee" font-weight="700" font-size="15">IO-module</text>
@@ -35,11 +35,12 @@
   <!-- onderste rij -->
   <g font-size="13">
     <rect x="40" y="330" width="220" height="110" rx="10" fill="#12261d" stroke="#24443a" stroke-width="2"/>
-    <rect x="58" y="350" width="34" height="50" rx="4" fill="#1a3550" stroke="#5b8bb8"/><rect x="68" y="344" width="14" height="6" fill="#5b8bb8"/>
-    <text x="104" y="366" fill="#eef2ee" font-weight="700" font-size="15">Victron</text>
-    <text x="104" y="386" fill="#a9bcb2">accu, zonnelader,</text>
-    <text x="104" y="403" fill="#a9bcb2">omvormer</text>
-    <text x="58" y="428" fill="#a9bcb2">meegelezen, alleen lezen</text>
+    <path d="M62 350 h30 a8 8 0 0 1 8 8 v18 a8 8 0 0 1 -8 8 h-18 l-9 8 v-8 h-3 a8 8 0 0 1 -8 -8 v-18 a8 8 0 0 1 8 -8 z" fill="#2f7a3a" stroke="#d8c48e"/>
+    <g stroke="#eef2ee" stroke-width="2.5" stroke-linecap="round"><line x1="64" y1="362" x2="90" y2="362"/><line x1="64" y1="372" x2="82" y2="372"/></g>
+    <text x="112" y="366" fill="#eef2ee" font-weight="700" font-size="15">Meldingen</text>
+    <text x="112" y="386" fill="#a9bcb2">WhatsApp bij een</text>
+    <text x="112" y="403" fill="#a9bcb2">alarm of status</text>
+    <text x="58" y="428" fill="#a9bcb2">via internet, met CallMeBot</text>
     <rect x="290" y="330" width="220" height="110" rx="10" fill="#12261d" stroke="#24443a" stroke-width="2"/>
     <rect x="306" y="350" width="70" height="46" rx="5" fill="#050a08" stroke="#24443a" stroke-width="2"/><rect x="312" y="356" width="58" height="34" rx="2" fill="#0f2a22"/>
     <text x="388" y="366" fill="#eef2ee" font-weight="700" font-size="15">Extra scherm</text>
@@ -54,7 +55,7 @@
     <text x="558" y="428" fill="#a9bcb2">wifi, Bluetooth of internet</text>
   </g>
   <path d="M120 286 L 135 326" fill="none" stroke="#d8c48e" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#p)"/>
-  <text x="140" y="312" fill="#a9bcb2" font-size="12">Bluetooth</text>
+  <text x="140" y="312" fill="#a9bcb2" font-size="12">internet</text>
   <path d="M260 286 L 360 326" fill="none" stroke="#d8c48e" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#p)" marker-start="url(#p)"/>
   <text x="318" y="300" fill="#a9bcb2" font-size="12">draadloos</text>
   <path d="M320 274 C 450 290, 560 290, 640 326" fill="none" stroke="#d8c48e" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#p)" marker-start="url(#p)"/>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bootcomputer: open boordcomputer voor je boot</title>
-<meta name="description" content="Bootcomputer is een open, niet-commercieel boordcomputerproject, vrij te gebruiken voor hobby: verlichting, schakelpaneel, weer, getij en stroming op één aanraakscherm. Werkt ook zonder internet. Nu in testfase.">
+<meta name="description" content="Bootcomputer is een open, niet-commercieel boordcomputerproject, vrij te gebruiken voor hobby: verlichting, schakelpaneel, weer, getij en stroming op één aanraakscherm, met WhatsApp-meldingen als er iets aan de hand is. Werkt ook zonder internet. Nu in testfase.">
 <meta property="og:title" content="Bootcomputer">
 <meta property="og:description" content="Open boordcomputer voor je boot, vrij voor hobbygebruik. Werkt ook zonder internet. In testfase.">
 <meta property="og:image" content="afbeeldingen/scherm-huispaneel.jpg">
@@ -56,6 +56,18 @@
     <div class="naast">
       <div class="raster een" id="connect-lijst"></div>
       <figure class="schema"><img id="connect-img" src="afbeeldingen/schema-verbinding.jpg" alt="" width="1200" height="720" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section id="meldingen" class="breed blok">
+    <h2 data-veld="meldingen_titel"></h2>
+    <p data-veld="meldingen_intro"></p>
+    <div class="naast">
+      <div>
+        <ul class="lijst" id="meldingen-lijst"></ul>
+        <article class="kaart connect let-op"><h3 data-veld="meldingen_let_op_titel"></h3><p data-veld="meldingen_let_op"></p></article>
+      </div>
+      <figure class="schema"><img id="meldingen-img" src="afbeeldingen/schema-meldingen.jpg" alt="" width="1200" height="720" loading="lazy"></figure>
     </div>
   </section>
 

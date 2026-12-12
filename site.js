@@ -57,7 +57,7 @@
       nl.appendChild(k);
     });
 
-    [["connect-img", d.connect_afbeelding], ["hardware-img", d.hardware_afbeelding]].forEach(function (paar) {
+    [["connect-img", d.connect_afbeelding], ["hardware-img", d.hardware_afbeelding], ["meldingen-img", d.meldingen_afbeelding]].forEach(function (paar) {
       var im = document.getElementById(paar[0]);
       if (!im) return;
       if (paar[1] && paar[1].bestand) { im.src = paar[1].bestand; im.alt = paar[1].alt || ""; }
@@ -70,6 +70,14 @@
       k.appendChild(el("h3", "", c.titel));
       k.appendChild(el("p", "", c.tekst));
       cl.appendChild(k);
+    });
+
+    var ml = document.getElementById("meldingen-lijst");
+    (d.meldingen || []).forEach(function (m) {
+      var li = el("li");
+      li.appendChild(el("strong", "", m.titel + ". "));
+      li.appendChild(document.createTextNode(m.tekst));
+      ml.appendChild(li);
     });
 
     var sl = document.getElementById("schermen-lijst");

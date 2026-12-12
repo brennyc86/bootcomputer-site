@@ -63,6 +63,23 @@ content:
         fields:
           - { name: bestand, label: Afbeelding, type: image }
           - { name: alt, label: Omschrijving voor schermlezers, type: string }
+      - { name: meldingen_titel, label: Titel meldingen (WhatsApp), type: string }
+      - { name: meldingen_intro, label: Uitleg meldingen, type: text }
+      - name: meldingen
+        label: Soorten meldingen
+        type: object
+        list: true
+        fields:
+          - { name: titel, label: Titel, type: string }
+          - { name: tekst, label: Tekst, type: text }
+      - { name: meldingen_let_op_titel, label: Titel let-op meldingen, type: string }
+      - { name: meldingen_let_op, label: Let op meldingen (internet nodig), type: text }
+      - name: meldingen_afbeelding
+        label: Schema meldingen
+        type: object
+        fields:
+          - { name: bestand, label: Afbeelding, type: image }
+          - { name: alt, label: Omschrijving voor schermlezers, type: string }
       - { name: schermen_titel, label: Titel schermafbeeldingen, type: string }
       - name: schermen
         label: Schermafbeeldingen
