@@ -11,6 +11,9 @@ Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
   `https://raw.githubusercontent.com/brennyc86/BKOS-NUI/main/firmware/releases.json` (veld `url_s3`).
 - `stijl.css`: opmaak (kleuren uit het logo: groen `#1c4030`, goud `#d8c48e`).
 - `afbeeldingen/`: logo, schermafbeeldingen, foto's, schema's (bron-SVG in `afbeeldingen/bron/`). Schermafbeeldingen bij voorkeur 800×480 (JPEG, ~80% kwaliteit).
+  Foto's (`foto-boot-*.jpg`) zijn eigen foto's van de eigenaar (geen foto's van internet gebruiken). `foto-boot-band.jpg` is een brede strook
+  voor de fotoband in WordPress (`bc-band`, max 380 px hoog). Schermafbeeldingen met een achtergrondfoto (huispaneel, apps) komen uit de demo
+  en hebben dezelfde foto als de ingebakken achtergrond in BKOS (`haven_fotos.h`).
 - `.pages.yml`: formulierdefinitie voor Pages CMS. **Voeg je een veld toe aan `inhoud.json`, zet het er dan ook
   in.** Anders laat Pages CMS het veld bij de volgende bewerking weg.
 - `tools/maak_wp_home.py` + `tools/wp/`: de WordPress-versie (test.bootcomputer.nl, later bootcomputer.nl op de

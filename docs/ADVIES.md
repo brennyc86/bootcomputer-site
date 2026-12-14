@@ -26,7 +26,7 @@ Er is geen build-stap. Je hebt deze bestanden:
 
 - `inhoud.json`: **alle teksten**, de functies, de downloads en de links. Dit is het enige bestand dat je normaal aanpast.
 - `index.html`, `stijl.css`, `site.js`: de opmaak. `site.js` zet de teksten uit `inhoud.json` op de pagina en haalt de nieuwste stabiele firmwareversie automatisch op uit `BKOS-NUI/firmware/releases.json`.
-- `afbeeldingen/`: logo, schermafbeelding (uit de demo) en twee zeilfoto's (Unsplash-licentie, al in gebruik op het HAVEN-scherm).
+- `afbeeldingen/`: logo, schermafbeelding (uit de demo) en twee eigen foto's van de boot (dezelfde als de ingebakken achtergrond in BKOS).
 - `AGENTS.md`: instructies voor elke AI (Claude, Grok, ChatGPT, Gemini) die de site aanpast.
 - `.pages.yml`: instellingen voor Pages CMS.
 

@@ -170,8 +170,8 @@ uit.append(group([heading(d["downloads_titel"]), para(d["downloads_intro"]), gro
                  cls="bc-sectie", anchor="downloads", layout=CON))
 
 # Sfeerfoto
-if "foto-botter.jpg" in media:
-    uit.append(image("foto-botter.jpg", "Een botter onder zeil op het water", cls="bc-band", align="full"))
+if "foto-boot-band.jpg" in media:
+    uit.append(image("foto-boot-band.jpg", "De boot van de maker onder zeil, met rode zeilen", cls="bc-band", align="full"))
 
 # Meedoen, licentie, disclaimer
 uit.append(group([heading(d["meedoen_titel"]), para(d["meedoen"]), lijst(d["meedoen_links"], "bc-links", links=True)],

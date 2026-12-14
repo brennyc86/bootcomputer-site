@@ -16,10 +16,10 @@ In gewone taal (de Engelse licentieteksten zijn bindend):
 - **Commercieel gebruik** (zoals verkopen, inbouwen in een product of dienst, of betaald installeren) mag **alleen in overleg**, met een aparte licentie. Neem daarvoor contact op via GitHub.
 - Er is geen enkele garantie. Het project is in testfase en het gebruik is op eigen risico. Het is geen vervanging van goedgekeurde navigatie- of veiligheidsapparatuur.
 
-## Onderdelen van anderen
+## Foto's
 
-Deze onderdelen houden hun eigen licentie:
-- de zeilfoto's `afbeeldingen/foto-*.jpg`: Unsplash-licentie
+De foto's van de boot (`afbeeldingen/foto-boot-*.jpg`, ook de achtergrond in de schermafbeeldingen) zijn eigen foto's van
+Brendan Koster en vallen, net als de andere afbeeldingen, onder CC BY-NC-SA 4.0.
 
 ## Bijdragen
 

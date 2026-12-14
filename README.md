@@ -18,4 +18,4 @@ Achtergrond (hosting, DNS, licentie, naamswijziging): [`docs/ADVIES.md`](docs/AD
 
 ## Licentie
 De code van de site valt onder PolyForm Noncommercial 1.0.0 ([`LICENSE`](LICENSE)). Teksten en afbeeldingen vallen onder
-CC BY-NC-SA 4.0, behalve de Unsplash-foto's. Uitleg staat in [`LICENTIE.md`](LICENTIE.md) en de afspraken voor bijdragen in [`CONTRIBUTING.md`](CONTRIBUTING.md).
+CC BY-NC-SA 4.0. Uitleg staat in [`LICENTIE.md`](LICENTIE.md) en de afspraken voor bijdragen in [`CONTRIBUTING.md`](CONTRIBUTING.md).
