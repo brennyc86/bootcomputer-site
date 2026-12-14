@@ -16,8 +16,9 @@ Elke push naar `main` staat binnen een paar minuten live. Er is geen build-stap.
   en hebben dezelfde foto als de ingebakken achtergrond in BKOS (`haven_fotos.h`).
 - `.pages.yml`: formulierdefinitie voor Pages CMS. **Voeg je een veld toe aan `inhoud.json`, zet het er dan ook
   in.** Anders laat Pages CMS het veld bij de volgende bewerking weg.
-- `tools/maak_wp_home.py` + `tools/wp/`: de WordPress-versie (test.bootcomputer.nl, later bootcomputer.nl op de
-  eigen server). Het script zet `inhoud.json` om naar WordPress-blokken (klassen `bc-*`); `tools/wp/` bevat de Extra CSS,
+- `tools/maak_wp_home.py` + `tools/wp/`: de WordPress-versie op de eigen server. Sinds 14 dec 2026 staat die live op
+  **bootcomputer.nl** (kopie van test.bootcomputer.nl, na akkoord van de eigenaar). Werk eerst op test.bootcomputer.nl; live pas na
+  zijn 🚀 (back-up vooraf, database + uploads van test naar live, search-replace van het domein, zichtbaar voor zoekmachines). Het script zet `inhoud.json` om naar WordPress-blokken (klassen `bc-*`); `tools/wp/` bevat de Extra CSS,
   globale stijlen, kop, voet, menu en `toepassen.php` (`wp eval-file`, met `BC_DIR` naar de map). Let op: de eigenaar
   bewerkt de WordPress-pagina zelf; opnieuw genereren overschrijft zijn wijzigingen. Alleen op verzoek.
 - `docs/ADVIES.md`: het oorspronkelijke advies (hosting, DNS, licentie, naamswijziging).
